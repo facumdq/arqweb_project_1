@@ -1,0 +1,15 @@
+<div class="counter-page">
+    <button (click)="decrement()" [disabled]="counter() <= 1" class="bg-gray-500 text-white px-4 py-2 rounded-md">-1</button>
+    <h2>{{ counter }}rem</h2>
+    <button (click)="increment()" [disabled]="counter() >= 10" class="bg-gray-500 text-white px-4 py-2 rounded-md">+1</button>
+</div>
+<div class="counter-page">
+    <button (click)="rotateDecrement()" [disabled]="rotate() <= 0" class="bg-gray-500 text-white px-4 py-2 rounded-md">-10</button>
+    <h2>{{ rotate }}deg</h2>
+    <button (click)="rotateIncrement()" [disabled]="rotate() >= 360" class="bg-gray-500 text-white px-4 py-2 rounded-md">+10</button>
+</div>
+<p
+    class="transition: all 0.3s ease; pointer-events: none; font-size: {{counter}}rem; transform: rotate({{rotate}}deg); font-weight: bold;"
+    >
+    Counter: Hola!
+</p>

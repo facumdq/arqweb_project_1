@@ -1,0 +1,17 @@
+<div class="flex flex-col gap-4 items-center justify-center w-fit #mt-40 mx-auto border p-5 rounded-md">
+    <h1 class="text-2xl font-bold mb-4">{{ name() }}</h1>
+    <dl class="grid grid-cols-2 gap-1 w-fit">
+        <td class="font-bold text-right">Nombre:</td>
+        <dd>{{ name() }}</dd>
+        <td class="font-bold text-right">Edad:</td>
+        <dd>{{ age() }}</dd>
+        <td class="font-bold text-right">Método:</td>
+        <dd>{{ heroDescription() }}</dd>
+        <td class="font-bold text-right">Capitalizado:</td>
+        <!-- <dd> {{ capitalizedName() }} </dd> -->
+         <dd> {{ name() | uppercase }} </dd>
+    </dl>
+    <button (click)="changeHero()" class="bg-gray-500 text-white px-4 py-2 rounded-md w-full">Cambiar nombre</button>
+    <button (click)="changeAge()" class="bg-gray-500 text-white px-4 py-2 rounded-md w-full">Cambiar edad</button>
+    <button (click)="resetHero()" class="bg-gray-500 text-white px-4 py-2 rounded-md w-full">Reset</button>
+</div>
